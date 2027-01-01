@@ -75,13 +75,7 @@ npm run start
 
 ## Docker Deployment
 
-Build your app first so `dist/` exists:
-
-```bash
-npm run build
-```
-
-Then build and run Docker image:
+The image builds `dist/` from source:
 
 ```bash
 docker build -t real-estate-ai-backend .
